@@ -10,6 +10,7 @@ A robust, feature-rich Streamlit application and Python toolkit for:
 CPU-first by default with optional GPU toggle. Designed to run on Ubuntu and Windows.
 
 ## Highlights
+- Tesseract training integration via tesstrain (export ground-truth + launch training)
 - Pluggable model adapters: Tesseract, EasyOCR, docTR, PaddleOCR, TrOCR (extensible)
 - Dataset registry with multiple label formats and previews
 - Caching of predictions (content-addressed) to avoid recomputation
