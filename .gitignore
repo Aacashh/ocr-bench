@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.ocr_bench/
+
+# Build
+build/
+dist/
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data and artifacts
+runs/
+models/
+artifacts/
+reports/
+.data/
+node_modules/
+
+# Caches
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Streamlit
+.streamlit/
